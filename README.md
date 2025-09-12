@@ -13,6 +13,24 @@ This repository explores early market adoption and promotional efficiency for bi
 | `requirements.txt` | Python dependencies. |
 | `Makefile` | Helper targets for setup, formatting, linting, and testing. |
 
+## Data Structure
+
+The synthetic panel data is generated as a **territory-month panel** where each row represents a single territory's performance in a specific month. The dataset includes the following columns:
+
+| Column | Description |
+| --- | --- |
+| `territory_id` | Unique identifier for a sales territory (integer) |
+| `month` | The specific month (date, starting from 2023-01-01) |
+| `hcp_count` | Number of healthcare professionals in that territory (50-300) |
+| `trials` | Number of product trials (derived from sales with some variation) |
+| `sales` | Sales performance (calculated based on promotional activities) |
+| `calls` | Number of sales calls made (5-40) |
+| `webinars` | Number of webinars conducted (0-5) |
+| `digital_spend` | Digital marketing spend (normally distributed around $2,000) |
+| `kol_events` | Key Opinion Leader events (0-3) |
+
+The data generation logic creates realistic promotional relationships where sales are influenced by promotional activities (calls, webinars, KOL events, digital spend) with some persistence from previous months.
+
 ## Quick start
 
 1. **Install dependencies**

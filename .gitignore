@@ -5,6 +5,7 @@ __pycache__/
 .env
 .env.*
 .ipynb_checkpoints/
+.ipynb
 .DS_Store
 data/*.parquet
 mlruns/
