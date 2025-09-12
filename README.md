@@ -21,16 +21,18 @@ This repository explores early market adoption and promotional efficiency for bi
    make setup  # creates .venv and installs requirements
    ```
 
-2. **Generate synthetic panel**
+2. **Train the baseline model**
+
+   Uses the included 20-row sample panel.
+
+   ```bash
+   python -m src.train_baseline --panel data/sample_panel.parquet --out models/xgb.json
+   ```
+
+3. **(Optional) Generate a larger synthetic panel**
 
    ```bash
    python data/generate_synthetic_panel.py --out data/territory_panel.parquet
-   ```
-
-3. **Train the baseline model**
-
-   ```bash
-   python -m src.train_baseline --panel data/territory_panel.parquet --out models/xgb.json
    ```
 
 4. **Launch the Streamlit prototype**
